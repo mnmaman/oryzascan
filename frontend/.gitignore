@@ -86,3 +86,8 @@ typings/
 
 # Node.js REPL history
 .node_repl_history
+
+# .env files
+.env
+.env.*
+!.env.example
