@@ -7,5 +7,6 @@ import cloudflare from '@astrojs/cloudflare';
 export default defineConfig({
   site: import.meta.env.SITE_URL,
   base: import.meta.env.BASE_PATH || '/',
+  output: 'static',
   adapter: cloudflare(),
 });
