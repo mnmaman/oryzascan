@@ -1,0 +1,18 @@
+<section class="card">
+  <h2>1. Upload Rice Leaf Image</h2>
+  <div id="dropZone" class="drop-zone">
+    <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden />
+    <div id="dropPrompt" class="drop-prompt">
+      <div class="upload-icon">📷</div>
+      <p class="drop-title">Drag & drop a rice leaf image here</p>
+      <p class="drop-sub">or click to browse (JPG, PNG, WebP)</p>
+    </div>
+    <img id="previewImage" class="preview-image hidden" alt="Selected rice leaf preview" />
+  </div>
+
+  <div class="actions">
+    <button id="analyzeBtn" class="btn btn-primary" disabled>Analyze Leaf</button>
+    <button id="clearBtn" class="btn btn-secondary" disabled>Clear</button>
+  </div>
+  <p id="errorMsg" class="error-msg hidden"></p>
+</section>

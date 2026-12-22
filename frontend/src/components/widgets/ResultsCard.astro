@@ -1,0 +1,26 @@
+<section class="card">
+  <h2>2. Prediction Result</h2>
+  <div id="emptyState" class="empty-state">
+    <p>Upload a leaf image and click <strong>Analyze Leaf</strong> to view the predicted class, confidence score, and top-3 probabilities.</p>
+  </div>
+
+  <div id="loadingState" class="loading-state hidden">
+    <div class="spinner"></div>
+    <p>Running CNN inference on local FastAPI backend...</p>
+  </div>
+
+  <div id="resultContent" class="result-content hidden">
+    <div class="top-prediction">
+      <span class="label">Predicted Class</span>
+      <h3 id="predictedClass">—</h3>
+      <div class="confidence-pill">
+        Confidence: <strong id="topConfidence">0.00%</strong>
+      </div>
+    </div>
+
+    <div class="top3-section">
+      <h4>Top-3 Class Probabilities</h4>
+      <div id="top3List" class="top3-list"></div>
+    </div>
+  </div>
+</section>
